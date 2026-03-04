@@ -1,0 +1,19 @@
+
+let random =  Math.floor(Math.random()*21) 
+let bodyy = document.querySelector("body")
+let num = document.querySelector('.number')
+
+let message = document.querySelector(".message")
+function check(){
+    let input =Number(document.querySelector(".guess").value) 
+    if(input === random){
+        message.textContent = "well done"
+        bodyy.style.backgroundColor = "green"
+        
+    }else if(input>random){
+        message.textContent = "too high"
+    }
+    else{
+        message.textContent = "too low"
+    }
+}

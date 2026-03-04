@@ -1,0 +1,4 @@
+let rundom
+function check(){
+
+}

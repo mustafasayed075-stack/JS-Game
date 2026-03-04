@@ -1,0 +1,17 @@
+let x = Math.random()*21
+
+let random =  Math.floor(x) 
+
+
+let message = document.querySelector(".message")
+function check(){
+    let input =Number(document.querySelector(".guess").value) 
+    if(input === random){
+        message.textContent = "well done"
+    }else if(input>random){
+        message.textContent = "too high"
+    }
+    else{
+        message.textContent = "too low"
+    }
+}
